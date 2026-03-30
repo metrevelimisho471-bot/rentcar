@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../styles/sign.css" />
+    <script src="../scripts/app.js" defer></script>
+    <script src="../scripts/sign.js" defer></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <!--header-->
+    <header class="header">
+      <nav class="navBar flex-row">
+        <ul class="navList flex-row">
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="./userpage.html">FINANCING</a></li>
+          <li><a href="./sign.html">SIGN IN</a></li>
+          <li><a href="./cars.html">CARS</a></li>
+          <li><a href="./car.html">ADD NEW CAR</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex-row actionBtns">
+        <button id="burgerBtn" class="burgerBtn"></button>
+      </div>
+    </header>
+    <!--main-->
+    <main>
+      <nav class="mobileNav flex-column" id="mobileNavId">
+        <ul class="navList flex-column">
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="./userpage.html">FINANCING</a></li>
+          <li><a href="./sign.html">SIGN IN</a></li>
+          <li><a href="./cars.html">CARS</a></li>
+          <li><a href="./car.html">ADD NEW CAR</a></li>
+        </ul>
+      </nav>
+      <!--section logo-->
+      <section class="logo flex-column">
+        <h1>DRIVE WITH YOUR DREAM CAR</h1>
+        <p>LUXURY CARS FOR RENT AT THE BEST PRICES</p>
+      </section>
+      <!--section container-->
+      <section id="authSection">
+        <div class="container">
+          <div class="buttons">
+            <h2 id="regBtn">REGISTRATION</h2>
+            <h2 id="signInBtn" class="active">SIGN IN</h2>
+          </div>
+
+          <!-- რეგისტრაცია -->
+          <form id="regForm" class="hidden">
+            <input
+              type="text"
+              id="regFirstName"
+              placeholder="First Name"
+              required />
+            <input
+              type="text"
+              id="regLastName"
+              placeholder="Last Name"
+              required />
+            <input type="email" id="regEmail" placeholder="Email" required />
+            <input
+              type="password"
+              id="regPassword"
+              placeholder="Password"
+              required />
+            <input
+              type="tel"
+              id="regNumber"
+              placeholder="Phone Number"
+              required />
+            <button type="submit">Register</button>
+          </form>
+
+          <!-- Sign In -->
+          <form id="signInForm">
+            <input
+              type="tel"
+              id="signInNumber"
+              placeholder="Phone Number"
+              required />
+            <input
+              type="password"
+              id="signInPassword"
+              placeholder="Password"
+              required />
+            <button type="submit">Sign In</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- user profile section -->
+      <section id="userSection" class="user-profile container hidden">
+        <div class="user-info">
+          <h2>
+            Welcome, <span id="userFirstName"></span>
+            <span id="userLastName"></span>!
+          </h2>
+          <p><span>Email:</span> <span id="userEmail"></span></p>
+          <p><span>Phone:</span> <span id="userPhone"></span></p>
+          <p><span>Role:</span> <span id="userRole"></span></p>
+          <button onclick="logout()">Log Out</button>
+        </div>
+        <div class="purchases">
+          <h2>My Rentals</h2>
+          <div id="purchasesList" class="purchases-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!--footer-->
+    <footer>
+      <div class="footer-container">
+        <h1>COME VISIT US!</h1>
+        <p class="subtitle">AND DRIVE AWAY WITH YOUR NEW CAR!</p>
+
+        <div class="contact-info">
+          <div class="info-box">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <p>info@mysite.com</p>
+              <p>info@mysite.com</p>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <p>500 Terry Francine Street</p>
+              <p>San Francisco, CA 94158</p>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <i class="fas fa-phone"></i>
+            <div>
+              <p>Tel: 123-456-7890</p>
+              <p>Fax: 123-456-7890</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map">
+          <iframe
+            src="https://www.google.com/maps?q=San+Francisco&output=embed"
+            width="100%"
+            height="300"
+            style="border: 0"
+            loading="lazy">
+          </iframe>
+        </div>
+
+        <div class="socials">
+          <i class="fab fa-facebook-f"></i>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-youtube"></i>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

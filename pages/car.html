@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../styles/car.css" />
+    <script src="../scripts/app.js" defer></script>
+    <script src="../scripts/car.js" defer></script>
+    <title>Add New Car</title>
+  </head>
+  <body>
+    <!--header-->
+    <header class="header">
+      <nav class="navBar flex-row">
+        <ul class="navList flex-row">
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="./userpage.html">FINANCING</a></li>
+          <li><a href="./sign.html">SIGN IN</a></li>
+          <li><a href="./cars.html">CARS</a></li>
+          <li><a href="./car.html">ADD NEW CAR</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex-row actionBtns">
+        <button id="burgerBtn" class="burgerBtn"></button>
+      </div>
+    </header>
+    <!--main-->
+    <main class="car-main">
+      <nav class="mobileNav flex-column" id="mobileNavId">
+        <ul class="navList flex-column">
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="./userpage.html">FINANCING</a></li>
+          <li><a href="./sign.html">SIGN IN</a></li>
+          <li><a href="./cars.html">CARS</a></li>
+          <li><a href="./car.html">ADD NEW CAR</a></li>
+        </ul>
+      </nav>
+
+      <section class="car-page container">
+        <div class="car-intro">
+          <p class="car-badge">AUTO EXPRESS</p>
+          <h1>Add Your Car In Minutes</h1>
+          <p class="car-text">
+            Fill in the details, upload photos and publish a clean new offer for
+            customers.
+          </p>
+
+          <div class="intro-points">
+            <div class="point-card">
+              <span>01</span>
+              <p>Simple form with the main information only.</p>
+            </div>
+            <div class="point-card">
+              <span>02</span>
+              <p>Add up to three photos for a better listing.</p>
+            </div>
+            <div class="point-card">
+              <span>03</span>
+              <p>Send the request directly to the API in one click.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-container">
+          <div class="form-header">
+            <p class="form-tag">New Offer</p>
+            <h2>Add New Car</h2>
+            <p class="form-text">Enter the car details and upload images.</p>
+          </div>
+
+          <div class="form-grid">
+            <div class="field-group">
+              <label for="brand">Brand</label>
+              <input type="text" id="brand" placeholder="BMW" />
+            </div>
+            <div class="field-group">
+              <label for="model">Model</label>
+              <input type="text" id="model" placeholder="X5" />
+            </div>
+            <div class="field-group">
+              <label for="year">Year</label>
+              <input type="number" id="year" placeholder="2022" />
+            </div>
+            <div class="field-group">
+              <label for="price">Price</label>
+              <input type="number" id="price" placeholder="120" step="any" />
+            </div>
+            <div class="field-group">
+              <label for="transmission">Transmission</label>
+              <input type="text" id="transmission" placeholder="Automatic" />
+            </div>
+            <div class="field-group">
+              <label for="city">City</label>
+              <input type="text" id="city" placeholder="Tbilisi" />
+            </div>
+            <div class="field-group">
+              <label for="latitude">Latitude</label>
+              <input
+                type="number"
+                id="latitude"
+                placeholder="41.7151"
+                step="any" />
+            </div>
+            <div class="field-group">
+              <label for="longitude">Longitude</label>
+              <input
+                type="number"
+                id="longitude"
+                placeholder="44.8271"
+                step="any" />
+            </div>
+            <div class="field-group">
+              <label for="fuelCapacity">Fuel Capacity</label>
+              <input type="number" id="fuelCapacity" placeholder="70" />
+            </div>
+            <div class="field-group">
+              <label for="capacity">Capacity</label>
+              <input type="number" id="capacity" placeholder="5" />
+            </div>
+            <div class="field-group">
+              <label for="createdBy"></label>
+              <input type="text" id="createdBy" placeholder="" />
+            </div>
+            <div class="field-group">
+              <label for="createdByEmail"></label>
+              <input
+                type="email"
+                id="createdByEmail"
+                placeholder="" />
+            </div>
+          </div>
+
+          <div class="upload-box">
+            <p class="upload-title">Upload Photos</p>
+            <div class="upload-grid">
+              <input type="file" id="image1" accept="image/*" />
+              <input type="file" id="image2" accept="image/*" />
+              <input type="file" id="image3" accept="image/*" />
+            </div>
+          </div>
+
+          <button class="submit-btn" onclick="addCar()">Publish Car</button>
+
+          <div id="message"></div>
+        </div>
+      </section>
+    </main>
+    <!--footer-->
+    <footer>
+      <div class="footer-container">
+        <h1>COME VISIT US!</h1>
+        <p class="subtitle">AND DRIVE AWAY WITH YOUR NEW CAR!</p>
+
+        <div class="contact-info">
+          <div class="info-box">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <p>info@mysite.com</p>
+              <p>info@mysite.com</p>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <p>500 Terry Francine Street</p>
+              <p>San Francisco, CA 94158</p>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <i class="fas fa-phone"></i>
+            <div>
+              <p>Tel: 123-456-7890</p>
+              <p>Fax: 123-456-7890</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map">
+          <iframe
+            src="https://www.google.com/maps?q=San+Francisco&output=embed"
+            width="100%"
+            height="300"
+            style="border: 0"
+            loading="lazy">
+          </iframe>
+        </div>
+
+        <div class="socials">
+          <i class="fab fa-facebook-f"></i>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-youtube"></i>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

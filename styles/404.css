@@ -1,0 +1,19 @@
+header {
+    display: flex;
+    justify-content: center;
+    
+}
+
+a, ul, li {
+    text-decoration: none;
+    list-style: none;
+    font-size: 40px;
+
+}
+
+body {
+  font-family: "Stack Sans Text", sans-serif;
+}
+
+.
+
