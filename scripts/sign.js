@@ -8,27 +8,27 @@ function showProfile() {
   document.getElementById("userPhone").textContent = user.phoneNumber;
   document.getElementById("userRole").textContent = user.role;
 
-  fetch(`https://rentcar.stepprojects.ge/Purchase/${user.phoneNumber}`)
-    .then((res) => res.json())
-    .then((purchases) => {
-      const list = document.getElementById("purchasesList");
-      if (!purchases || !purchases.length) {
-        list.innerHTML = "<p class='no-purchases'>No purchases yet.</p>";
-        return;
-      }
-      list.innerHTML = purchases
-        .map(
-          (p) => `
-          <div class="purchase-card">
-            <h3>${p.carBrand} ${p.carModel}</h3>
-            <p>City: ${p.city}</p>
-            <p>Price Paid: $${p.pricePaid}</p>
-          </div>
-        `,
-        )
-        .join("");
-    })
-    .catch((err) => console.error(err));
+  // fetch(`https://rentcar.stepprojects.ge/Purchase/${user.phoneNumber}`)
+  //   .then((res) => res.json())
+  //   .then((purchases) => {
+  //     const list = document.getElementById("purchasesList");
+  //     if (!purchases || !purchases.length) {
+  //       list.innerHTML = "<p class='no-purchases'>No purchases yet.</p>";
+  //       return;
+  //     }
+  //     list.innerHTML = purchases
+  //       .map(
+  //         (p) => `
+  //         <div class="purchase-card">
+  //           <h3>${p.carBrand} ${p.carModel}</h3>
+  //           <p>City: ${p.city}</p>
+  //           <p>Price Paid: $${p.pricePaid}</p>
+  //         </div>
+  //       `,
+  //       )
+  //       .join("");
+  //   })
+  //   .catch((err) => console.error(err));
 }
 
 function logout() {

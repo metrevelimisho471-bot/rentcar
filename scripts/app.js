@@ -9,15 +9,26 @@ if (burger && mobileMenu && header) {
     mobileMenu.classList.toggle("activeMenu");
     header.classList.toggle("menuOpen");
   });
-}
 
+  // Close menu when clicking a link
+  const mobileLinks = document.querySelectorAll(".mobileNav a");
+  mobileLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      burger.classList.remove("activeBurger");
+      mobileMenu.classList.remove("activeMenu");
+      header.classList.remove("menuOpen");
+    });
+  });
+}
 
 // ================== LOAD CARS ==================
 function loadCars() {
   const container = document.getElementById("carsContainer");
   if (!container) return;
 
-  fetch("https://rentcar.stepprojects.ge/api/Car/filter?pageIndex=1&pageSize=10")
+  fetch(
+    "https://rentcar.stepprojects.ge/api/Car/filter?pageIndex=1&pageSize=10",
+  )
     .then((resp) => resp.json())
     .then((data) => {
       renderCars(data.data);
@@ -66,7 +77,9 @@ function openModal(id) {
     .then((car) => {
       if (!car) return;
 
-      const images = [car.imageUrl1, car.imageUrl2, car.imageUrl3].filter(Boolean);
+      const images = [car.imageUrl1, car.imageUrl2, car.imageUrl3].filter(
+        Boolean,
+      );
 
       document.getElementById("modalImages").innerHTML = images
         .map((url) => `<img src="${url}" alt="car image">`)
@@ -116,7 +129,7 @@ function purchaseCar(carId) {
 
 // ================== ANIMATION ==================
 const lines = document.querySelectorAll(
-  ".yellowline, .yellowline2, .yellowline3"
+  ".yellowline, .yellowline2, .yellowline3",
 );
 
 const observer = new IntersectionObserver((entries) => {

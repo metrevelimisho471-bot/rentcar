@@ -120,7 +120,7 @@ function showCards(cars) {
         .then((res) => res.json())
         .then((data) => {
           alert(`Rented! ${data.brand} ${data.model} — $${data.pricePaid}/day`);
-        })
+        })  
         .catch((err) => console.error(err));
     });
 

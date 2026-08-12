@@ -6,6 +6,22 @@ function fileToBase64(file) {
   });
 }
 
+function fillCreatorFields() {
+  const user = JSON.parse(localStorage.getItem("user"));
+  if (!user) return;
+
+  const createdBy = document.getElementById("createdBy");
+  const createdByEmail = document.getElementById("createdByEmail");
+
+  if (createdBy && !createdBy.value) {
+    createdBy.value = user.phoneNumber || user.ownerPhoneNumber || "";
+  }
+
+  if (createdByEmail && !createdByEmail.value) {
+    createdByEmail.value = user.email || user.emailAddress || "";
+  }
+}
+
 async function addCar() {
   const formData = new FormData();
 
@@ -55,3 +71,7 @@ async function addCar() {
       console.error(err);
     });
 }
+
+document.addEventListener("DOMContentLoaded", () => {
+  fillCreatorFields();
+});

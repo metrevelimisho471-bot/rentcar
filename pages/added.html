@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/added.css">
+    <script src="../scripts/added.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+      <!--header-->
+    <header class="header">
+      <nav class="navBar flex-row">
+        <ul class="navList flex-row">
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="./userpage.html">FINANCING</a></li>
+          <li><a href="../pages/sign.html">SIGN IN</a></li>
+          <li><a href="../pages/cars.html">CARS</a></li>
+          <li><a href="../pages/car.html">ADD NEW CAR</a></li>
+          <li><a href="../pages/added.html">USER PROFILE</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex-row actionBtns">
+        <button id="burgerBtn" class="burgerBtn"></button>
+      </div>
+    </header>
+    <!--main -->
+    <main>
+        <nav class="mobileNav flex-column" id="mobileNavId">
+        <ul class="navList flex-column">
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./pages/userpage.html">FINANCING</a></li>
+          <li><a href="./pages/sign.html">SIGN IN</a></li>
+          <li><a href="./pages/cars.html">CARS</a></li>
+          <li><a href="./pages/car.html">ADD NEW CAR</a></li>
+          <li><a href="./pages/added.html">USER PROFILE</a></li>
+          <li><a href="../pages/added.html">USER PROFILE</a></li>
+        </ul>
+      </nav>
+      <!--section hero-->
+      <section class="hero">
+       <div class="container">
+        <a href="./addedcars.html" class="button">VIEW ADDED CARS</a>
+       </div>
+      </section>
+
+      <!--section rented-->
+      <sectiion>
+  <div id="authSection">
+    <h2>PLEASE SIGN IN </h2>
+    <a href="./sign.html">Go to Sign In</a>
+  </div>
+
+
+  <div id="userSection" class="hidden">
+
+    <div class="profile-box">
+      <h2>USER PROFILE</h2>
+      <p><strong>First Name:</strong> <span id="userFirstName"></span></p>
+      <p><strong>Last Name:</strong> <span id="userLastName"></span></p>
+      <p><strong>Email:</strong> <span id="userEmail"></span></p>
+      <p><strong>Phone:</strong> <span id="userPhone"></span></p>
+      <p><strong>Role:</strong> <span id="userRole"></span></p>
+    </div>
+
+    <h2>MY RENTED CARS</h2>
+    <div id="purchasesList" class="purchases-container"></div>
+
+  </div>
+      </sectiion>
+    </main>
+     <!--footer-->
+    <footer>
+      <div class="footer-container">
+        <h1>COME VISIT US!</h1>
+        <p class="subtitle">AND DRIVE AWAY WITH YOUR NEW CAR!</p>
+
+        <div class="contact-info">
+          <div class="info-box">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <p>info@mysite.com</p>
+              <p>info@mysite.com</p>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <p>500 Terry Francine Street</p>
+              <p>San Francisco, CA 94158</p>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <i class="fas fa-phone"></i>
+            <div>
+              <p>Tel: 123-456-7890</p>
+              <p>Fax: 123-456-7890</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map">
+          <iframe
+            src="https://www.google.com/maps?q=San+Francisco&output=embed"
+            width="100%"
+            height="300"
+            style="border: 0"
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+
+        <div class="socials">
+          <i class="fab fa-facebook-f"></i>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-youtube"></i>
+        </div>
+      </div>
+    </footer>
+</body>
+</html>
